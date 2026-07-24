@@ -120,7 +120,8 @@ platforms:
     - id: "jin10"
       name: "金十数据"
 
-      
+    - id: "hupu"
+      name: "虎扑"
 
 
 
